@@ -63,3 +63,7 @@ html[data-l=zh] .essay{font-size:18px;max-width:37em}html[data-l=zh] .essay .ede
 .essay .edek{margin:0}.essay>.tg{margin:12px 0 30px}.term{padding:20px 0;border-block:1px solid var(--line);color:var(--soft);font-size:18px;line-height:1.6}.term b{font-weight:400;color:var(--ink)}html[data-l=zh] .term{font-size:16.5px;line-height:1.9}.cite{overflow-wrap:anywhere;text-align:left!important}.st{padding-bottom:0}.etitle img[src="n-leaving.jpg"]{object-position:50% 64%}@media(min-width:901px){.etitle img[src="n-leaving.jpg"]~h1{max-width:13em!important}}
 @media(max-width:900px){.cat{grid-template-columns:minmax(0,1fr)}.ch{position:static}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media(max-width:900px){.open::after,.title::after{background:linear-gradient(#1d1512b8,#1d151270 16%,#1d151200 34%,#1d151226 50%,#1d1512e0)}}
+
+.open>.loc,.title>.loc{position:absolute;z-index:1;right:max(5vw,16px);bottom:clamp(36px,6vh,64px);margin:0;font-size:15px;letter-spacing:.05em;color:#ffffffc7}html[data-l=zh] :is(.open,.title)>.loc{font-size:13px;letter-spacing:.1em}@media(max-width:900px){.open>.loc,.title>.loc{right:16px;bottom:12px;font-size:13px}html[data-l=zh] :is(.open,.title)>.loc{font-size:12px}}
